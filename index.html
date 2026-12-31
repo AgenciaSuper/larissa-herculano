@@ -21,7 +21,7 @@
 <link rel="preload" as="image" href="img/hero-larissa.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <style>
 /* --u = 1 pixel da arte do Photoshop (prancheta de 1920).
    Celular: a arte inteira ocupa a largura da tela, igual ao PSD.
@@ -55,7 +55,8 @@ section,.fim{position:relative;overflow:hidden;height:calc(var(--h)*var(--u))}
   .solta-h{-webkit-mask:linear-gradient(90deg,transparent,#000 15%,#000 80%,transparent);mask:linear-gradient(90deg,transparent,#000 15%,#000 80%,transparent)}
   .solta-s{-webkit-mask:linear-gradient(90deg,transparent,#000 18%,#000 72%,transparent 98%);mask:linear-gradient(90deg,transparent,#000 18%,#000 72%,transparent 98%)}
 }
-.credito{padding:10px 20px;background:var(--ouro);color:var(--vinho);font:400 14px/1.6 Montserrat,Arial,sans-serif;text-align:center}
+.credito{padding:10px 20px;background:var(--ouro);color:var(--vinho);font:italic 400 14px/1.6 Montserrat,Arial,sans-serif;text-align:center}
+.credito span{margin:0 .35em}
 .credito a{display:inline-block;padding:4px 0;color:inherit;font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
 .credito a:focus-visible{outline-color:var(--vinho)}
 @media(max-width:899px){.credito{font-size:10px;padding:3px 12px}}
@@ -164,7 +165,7 @@ section,.fim{position:relative;overflow:hidden;height:calc(var(--h)*var(--u))}
     <a class="e bola" style="--x:333.8;--y:1123;--w:45.8;--h:45.8;--i:18" href="https://t.me/Larissa_Herculano" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.700 3.600 18.600 19.200c-.2 1-.9 1.300-1.700.8l-4.700-3.500-2.300 2.200c-.3.300-.5.500-1 .5l.3-4.800L18 6.500c.4-.3-.1-.5-.6-.2L6.600 13.100 2 11.600c-1-.3-1-1 .2-1.500l18.100-7c.8-.3 1.600.2 1.400.5z"/></svg></a>
   </div>
 </div>
-<p class="credito">Desenvolvido por <a href="https://superdigitais.com.br/" target="_blank" rel="noopener">superdigitais.com.br</a> - <a href="https://www.instagram.com/super.solucoesdigitais/" target="_blank" rel="noopener">@super.solucoesdigitais</a></p>
+<p class="credito">Desenvolvido por <a href="https://superdigitais.com.br/" target="_blank" rel="noopener">superdigitais.com.br</a> <span aria-hidden="true">|</span> <a href="https://www.instagram.com/super.solucoesdigitais/" target="_blank" rel="noopener">@super.solucoesdigitais</a></p>
 <script>
 // brasas do fundo
 document.querySelectorAll('.brasas').forEach(b=>{
